@@ -17,6 +17,7 @@ vector<int> encodeHamming(const vector<int> &d)
     while ((1 << r) < (m + r + 1))
         ++r;
 
+    // Creating data with parity bits
     vector<int> code(m + r + 1, 0); // 1-indexed
     int j = 0;
     for (int i = 1; i <= m + r; ++i)
