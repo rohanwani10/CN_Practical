@@ -100,10 +100,12 @@ int main()
     else
     {
         cout << "Result: CRC error detected! Retransmission required.\n";
+        int value = std::stoi(rem, nullptr, 2);
+        cout << "Value: " << value << endl;
     }
 
     closesocket(clientFd);
     closesocket(serverFd);
     WSACleanup();
     return 0;
-}   
+}
